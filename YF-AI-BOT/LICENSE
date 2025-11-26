@@ -1,0 +1,43 @@
+MIT License
+
+Copyright (c) 2024 Youssef Al-Foal (YF AI BOT)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+ADDITIONAL TERMS:
+
+1. Use of WhatsApp Integration:
+   - This bot uses the unofficial WhatsApp Web protocol via Baileys
+   - Use at your own risk and comply with WhatsApp's Terms of Service
+   - The author is not responsible for any account bans or restrictions
+
+2. Use of AI Services:
+   - Groq API: Respect their API limits and terms of service
+   - Google Gemini: Comply with Google's AI Principles and Policies
+
+3. Liability:
+   - This bot is provided "as-is" without any warranties
+   - The author is not responsible for any harm, data loss, or misuse
+   - Users are responsible for how they use this bot
+
+4. Commercial Use:
+   - For commercial use, please seek proper licensing
+   - Credit must be given to the original author

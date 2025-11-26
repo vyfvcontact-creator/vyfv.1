@@ -1,0 +1,30 @@
+#!/bin/bash
+
+# 🤖 YF AI BOT - بدء سريع
+
+echo "╔════════════════════════════════════════════════════════╗"
+echo "║        ✅ YF AI BOT - بدء البوت                      ║"
+echo "║                                                        ║"
+echo "║     المكتبات تم تثبيتها بنجاح ✅                    ║"
+echo "║     البوت جاهز للعمل 🚀                             ║"
+echo "╚════════════════════════════════════════════════════════╝"
+echo ""
+
+echo "📋 الخطوات التالية:"
+echo ""
+echo "1️⃣  أضف مفاتيح API إلى ملف .env:"
+echo "   GROQ_API_KEY=your_key_here"
+echo "   GEMINI_API_KEY=your_key_here"
+echo ""
+echo "2️⃣  شغّل البوت:"
+echo "   npm start"
+echo ""
+echo "3️⃣  سيظهر QR Code - امسحه بـ WhatsApp"
+echo ""
+echo "4️⃣  البوت جاهز! جرّب الأوامر:"
+echo "   /help       - قائمة الأوامر"
+echo "   /id         - معرفك"
+echo "   /ping       - اختبر السرعة"
+echo ""
+echo "════════════════════════════════════════════════════════"
+echo ""

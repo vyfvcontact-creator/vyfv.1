@@ -1,0 +1,38 @@
+#!/bin/bash
+
+# Replit Configuration Script
+# This sets up the bot for Replit environment
+
+echo "🔧 Setting up YF AI BOT for Replit..."
+
+# Install dependencies
+npm install
+
+# Create necessary directories
+mkdir -p session
+mkdir -p generated_files
+
+# Display setup instructions
+echo ""
+echo "╔═══════════════════════════════════════════════════╗"
+echo "║        🤖 YF AI BOT - Replit Setup Complete       ║"
+echo "╚═══════════════════════════════════════════════════╝"
+echo ""
+echo "📝 Configuration Steps:"
+echo ""
+echo "1. Click on .env file"
+echo "2. Add your Groq API key:"
+echo "   GROQ_API_KEY=your_key_here"
+echo ""
+echo "3. Add your Gemini API key:"
+echo "   GEMINI_API_KEY=your_key_here"
+echo ""
+echo "4. Set your WhatsApp number:"
+echo "   ADMIN_ID=201234567890@s.whatsapp.net"
+echo ""
+echo "5. Save the file"
+echo ""
+echo "6. Click 'Run' to start the bot"
+echo ""
+echo "✅ The bot is ready to be deployed!"
+echo ""
